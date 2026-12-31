@@ -5,8 +5,8 @@ Aplicación web interactiva para visualizar y construir una cortadora de vinil t
 📁 Archivos
 
 - `index.html` - Página principal
-- `css/style.css` - Estilos
-- `js/main.js` - Lógica Three.js y planos SVG
+- `style.css` - Estilos
+- `main.js` - Lógica Three.js y planos SVG
 
 🚀 Cómo usar
 
