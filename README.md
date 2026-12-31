@@ -113,4 +113,4 @@ vs. Cortadora comercial: 200-500
 
 📄 Licencia
 
-Proyecto educativo de dominio público.
+Proyecto educativo de dominio público con licencia GNU-GPL3.
